@@ -9,54 +9,117 @@
 <meta name="theme-color" content="#072834">
 <link rel="icon" href="img/logo-iso.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#072834;--orange:#FF881F;--grey:#EDEDED}
+:root{--navy:#072834;--navy2:#0c3443;--orange:#FF881F;--grey:#EDEDED;--ink:#3c555f}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,sans-serif;background:var(--grey);color:var(--navy);line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:720px;margin:0 auto;padding:0 22px}
-.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--navy) url(img/estudio.jpg) center/cover}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,40,52,.7) 0%,rgba(7,40,52,.15) 30%,rgba(7,40,52,.55) 60%,var(--navy) 100%)}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--grey);color:var(--navy);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+em.p{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--orange)}
+
+/* HERO */
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--navy) url(img/estudio.jpg) center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,40,52,.75) 0%,rgba(7,40,52,.2) 25%,rgba(7,40,52,.78) 58%,var(--navy) 100%)}
 .hero>*{position:relative}
 .top{position:absolute;top:22px;left:0;right:0}
 .top .wrap{display:flex;align-items:center;gap:12px}
 .top img:first-child{height:40px}.top img:last-child{height:19px}
 .chip{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:var(--navy);font-weight:700;font-size:13px;letter-spacing:.16em;padding:8px 16px;border-radius:99px;text-transform:uppercase}
-h1{font-weight:900;font-size:clamp(32px,8.5vw,54px);line-height:1.04;letter-spacing:-.02em;margin:18px 0 10px}
+h1{font-weight:900;font-size:clamp(32px,8.5vw,56px);line-height:1.04;letter-spacing:-.02em;margin:18px 0 12px}
 h1 em{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--orange);letter-spacing:0}
-.sub{font-weight:300;font-size:18px;color:var(--grey);max-width:30em}
-.hero .wrap{padding-bottom:40px}
+.sub{font-weight:300;font-size:18px;color:var(--grey);max-width:32em}
+.hero .wrap{padding-bottom:36px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:15px;color:var(--grey)}
+.facts b{color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:16px;text-decoration:none;padding:15px 22px;border-radius:14px;border:2px solid transparent;min-height:52px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;padding:15px 22px;border-radius:14px;border:2px solid transparent;min-height:52px;cursor:pointer}
 .btn-o{background:var(--orange);color:var(--navy)}
-.btn-g{border-color:rgba(237,237,237,.5);color:#fff}
-.btn-n{background:var(--navy);color:#fff}
-.btn-l{border-color:var(--navy);color:var(--navy)}
-section{padding:56px 0}
+.btn-g{border-color:rgba(237,237,237,.5);color:#fff;background:transparent}
+.scroll{margin-top:26px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:rgba(237,237,237,.7)}
+
+/* SECTIONS */
+section{padding:64px 0}
 .k{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
-h2{font-weight:900;font-size:clamp(26px,6vw,36px);line-height:1.1;letter-spacing:-.015em;margin-bottom:16px}
-h2 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--orange)}
-p+p{margin-top:12px}
+h2{font-weight:900;font-size:clamp(27px,6.4vw,38px);line-height:1.1;letter-spacing:-.015em;margin-bottom:18px}
+h3{font-weight:700;font-size:19px;line-height:1.3}
+p+p{margin-top:14px}
 .lead{font-size:18px}
-.list{list-style:none;display:grid;gap:14px;margin-top:22px}
-.list li{display:flex;gap:16px;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 1px 0 rgba(7,40,52,.06)}
-.list .n{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--orange);font-size:28px;line-height:1}
-.list b{display:block;font-weight:700}
+.muted{color:var(--ink)}
+
+.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.sign{background:#fff;border-radius:18px;padding:20px 16px;text-align:center}
+.sign svg{width:44px;height:44px;margin:0 auto 10px;stroke:var(--orange);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sign b{display:block;font-size:15px;line-height:1.3}
+@media(max-width:520px){.signs{grid-template-columns:1fr}.sign{display:flex;align-items:center;gap:14px;text-align:left;padding:16px 18px}.sign svg{margin:0;flex:none;width:38px;height:38px}}
+
+.quote{margin-top:28px;border-left:4px solid var(--orange);padding:4px 0 4px 18px;font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:22px;line-height:1.35}
+
+.for{display:grid;gap:10px;margin-top:22px;list-style:none}
+.for li{display:flex;gap:12px;align-items:flex-start}
+.for li:before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23072834' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+
+.learn{display:grid;gap:14px;margin-top:26px}
+.card{background:#fff;border-radius:20px;padding:24px 22px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+.card .n{grid-row:span 2;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--orange);font-size:38px;line-height:1}
+.card p{color:var(--ink);font-size:15.5px}
+
 .dark{background:var(--navy);color:#fff}
-.dark .lead{color:var(--grey)}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.info div{border:1px solid rgba(255,136,31,.45);border-radius:14px;padding:14px 16px}
+.dark .muted,.dark .lead{color:var(--grey)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.how div{border:1px solid rgba(255,136,31,.4);border-radius:18px;padding:20px 18px}
+.how b{display:block;font-size:18px;margin-bottom:4px}
+.how span{font-size:14.5px;color:var(--grey)}
+@media(max-width:600px){.how{grid-template-columns:1fr}}
+
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.info div{background:#fff;border-radius:16px;padding:16px 18px}
 .info small{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
-.info b{display:block;font-size:17px;margin-top:2px}
-.info span{font-size:13px;font-weight:300;color:var(--grey)}
-.info a{color:#fff}
-.limit{margin-top:18px;background:var(--orange);color:var(--navy);border-radius:14px;padding:16px 18px;font-weight:700;text-align:center;letter-spacing:.04em}
-.foot{padding:34px 0 110px;font-size:14px;color:#4b5f68;text-align:center}
+.info b{display:block;font-size:18px;margin-top:2px;line-height:1.3}
+.info span{font-size:13.5px;color:var(--ink)}
+.info a{color:var(--navy)}
+.limit{margin-top:14px;background:var(--orange);color:var(--navy);border-radius:16px;padding:16px 18px;font-weight:700;text-align:center;letter-spacing:.05em}
+.map{margin-top:14px;border-radius:18px;overflow:hidden;background:#d8dee0;aspect-ratio:16/9}
+.map iframe{width:100%;height:100%;border:0;display:block}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.about img{border-radius:20px;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:640px){.about{grid-template-columns:1fr}.about img{aspect-ratio:16/10}}
+
+/* FORM */
+form{margin-top:26px;display:grid;gap:14px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.f2{grid-template-columns:1fr}}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--grey)}
+label i{font-style:normal;font-weight:300;opacity:.75}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--navy);background:#fff;border:2px solid transparent;border-radius:12px;padding:13px 14px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--orange)}
+textarea{min-height:110px;resize:vertical}
+.radios{display:flex;gap:10px}
+.radios label{flex:1;margin:0;display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(237,237,237,.08);border:2px solid rgba(237,237,237,.25);border-radius:12px;padding:12px;cursor:pointer;font-size:15px;color:#fff}
+.radios input{width:auto;accent-color:var(--orange)}
+.radios label:has(input:checked){border-color:var(--orange);background:rgba(255,136,31,.12)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;font-weight:300;color:var(--grey);line-height:1.5}
+.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--orange)}
+.hp{position:absolute;left:-9999px}
+.send{width:100%;font-size:17px;padding:17px}
+.send[disabled]{opacity:.6;cursor:wait}
+.msg{display:none;border-radius:16px;padding:22px;text-align:center}
+.msg.ok{display:block;background:var(--orange);color:var(--navy)}
+.msg.ok b{display:block;font-size:22px;font-weight:900}
+.msg.err{display:block;background:rgba(237,237,237,.1);color:#fff;border:1px solid rgba(237,237,237,.3)}
+.msg.err a{color:var(--orange);font-weight:700}
+.alt{margin-top:22px;text-align:center;font-size:15px;color:var(--grey)}
+.alt a{color:#fff;font-weight:700}
+.legal{margin-top:18px;font-size:12px;line-height:1.55;color:rgba(237,237,237,.6)}
+
+.foot{padding:34px 0 110px;font-size:14px;color:var(--ink);text-align:center}
 .foot a{color:inherit}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(7,40,52,.96);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;backdrop-filter:blur(8px)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(7,40,52,.96);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;backdrop-filter:blur(8px);transform:translateY(0);transition:transform .25s}
+.bar.hide{transform:translateY(110%)}
 .bar .btn{flex:1;padding:13px 10px;font-size:15px}
-@media(min-width:720px){.bar{display:none}.foot{padding-bottom:40px}}
+@media(min-width:760px){.bar{display:none}.foot{padding-bottom:40px}}
 </style>
 </head>
 <body>
@@ -64,53 +127,122 @@ p+p{margin-top:12px}
 <header class="hero">
   <div class="top"><div class="wrap"><img src="img/logo-iso.png" alt=""><img src="img/logo-word-blanco.png" alt="Adinfit Studio"></div></div>
   <div class="wrap">
-    <span class="chip">Sábado 12 de diciembre</span>
+    <span class="chip">Taller · Sábado 12 de diciembre</span>
     <h1>¿Quieres ayudar a tus padres a mantenerse <em>activos y autónomos?</em></h1>
-    <p class="sub">Taller práctico para familiares de personas mayores. Grupo de 10 personas como máximo.</p>
+    <p class="sub">Taller práctico para familiares de personas mayores, con los entrenadores de Adinfit Studio.</p>
+    <div class="facts"><span><b>2 horas</b></span><span><b>Egia</b> · Donostia</span><span><b>30 €</b> · gratis para clientes</span><span><b>Máx. 10 personas</b></span></div>
     <div class="btns">
-      <a class="btn btn-o" href="#reserva">Reservar plaza</a>
-      <a class="btn btn-g" href="#info">Ver la información</a>
+      <a class="btn btn-o" href="#reserva">Reservar mi plaza</a>
+      <a class="btn btn-g" href="#porque">Ver toda la información</a>
     </div>
   </div>
 </header>
 
 <main>
-<section id="info"><div class="wrap">
+
+<section id="porque"><div class="wrap">
   <div class="k">Por qué este taller</div>
-  <h2>Que sigan disfrutando de su vida <em>durante más tiempo</em></h2>
-  <p class="lead">Con los años, nuestros padres pueden empezar a perder fuerza, equilibrio y movilidad. Actividades cotidianas como levantarse de una silla, subir escaleras o caminar con seguridad pueden volverse cada vez más difíciles.</p>
-  <p>En Adinfit queremos enseñarte cómo ayudarles a conservar su fuerza, su movilidad y su independencia para que sigan disfrutando de su vida durante más tiempo.</p>
+  <h2>Lo cotidiano empieza a <em class="p">costar</em></h2>
+  <p class="lead">Con los años, nuestros padres pueden empezar a perder fuerza, equilibrio y movilidad. Y lo notamos en gestos de todos los días que antes hacían sin pensar.</p>
+  <div class="signs">
+    <div class="sign"><svg viewBox="0 0 48 48"><path d="M14 8v30M14 26h20v12M34 26V14"/><path d="M10 38h8M30 38h8"/></svg><b>Levantarse de una silla</b></div>
+    <div class="sign"><svg viewBox="0 0 48 48"><path d="M6 40h10v-8h10v-8h10v-8h8"/></svg><b>Subir escaleras</b></div>
+    <div class="sign"><svg viewBox="0 0 48 48"><circle cx="26" cy="8" r="4"/><path d="M24 14l-5 12 6 5 2 11M19 26l-7 4M25 18l7 6 6-2M21 32l-5 10"/></svg><b>Caminar con seguridad</b></div>
+  </div>
+  <p style="margin-top:26px">En Adinfit queremos enseñarte cómo ayudarles a <b>conservar su fuerza, su movilidad y su independencia</b>, para que sigan disfrutando de su vida durante más tiempo.</p>
+  <div class="quote">No se trata de que hagan deporte. Se trata de que sigan haciendo su vida.</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="k">Para quién es</div>
+  <h2>Pensado para ti si…</h2>
+  <ul class="for">
+    <li>Tienes padres, abuelos o familiares mayores y quieres que sigan valiéndose por sí mismos.</li>
+    <li>Has notado que les cuesta más levantarse, subir escaleras o caminar con confianza.</li>
+    <li>Quieres ayudarles a moverse, pero no sabes muy bien por dónde empezar ni qué es seguro.</li>
+    <li>Te gustaría saber cuándo basta con hacer ejercicio en casa y cuándo conviene ir a un profesional.</li>
+  </ul>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
   <div class="k">Qué aprenderás</div>
-  <h2>Cuatro cosas que te llevas a casa</h2>
-  <ul class="list">
-    <li><span class="n">01</span><div><b>Ejercicios sencillos y seguros</b>Para trabajar su fuerza, su equilibrio, su movilidad y su coordinación.</div></li>
-    <li><span class="n">02</span><div><b>Cómo ayudarles en su día a día</b>Para favorecer su autonomía.</div></li>
-    <li><span class="n">03</span><div><b>Cómo motivarles</b>A mantenerse activos y a incorporar el movimiento en sus rutinas.</div></li>
-    <li><span class="n">04</span><div><b>Qué precauciones tener</b>Y cuándo es necesario acudir a un profesional.</div></li>
-  </ul>
-  <p style="margin-top:22px">Una formación cercana, participativa y muy práctica, en la que podrás aprender, compartir experiencias y resolver tus dudas con nuestros entrenadores.</p>
+  <h2>Cuatro cosas que te <em class="p">llevas a casa</em></h2>
+  <div class="learn">
+    <div class="card"><span class="n">01</span><h3>Ejercicios sencillos y seguros</h3><p>Ejercicios para trabajar su fuerza, su equilibrio, su movilidad y su coordinación, que podrás hacer con ellos sin material especial.</p></div>
+    <div class="card"><span class="n">02</span><h3>Cómo ayudarles en su día a día</h3><p>Pequeños cambios y apoyos en su rutina diaria para favorecer su autonomía, en lugar de hacerles las cosas.</p></div>
+    <div class="card"><span class="n">03</span><h3>Cómo motivarles a moverse</h3><p>Ideas para que se mantengan activos y para incorporar el movimiento en sus rutinas de forma natural, sin que lo vivan como una obligación.</p></div>
+    <div class="card"><span class="n">04</span><h3>Precauciones y cuándo pedir ayuda</h3><p>Qué precauciones tener en cuenta y cuándo es necesario acudir a un profesional.</p></div>
+  </div>
 </div></section>
 
-<section class="dark" id="reserva"><div class="wrap">
-  <div class="k">Información y reserva</div>
-  <h2>Reserva tu plaza</h2>
-  <p class="lead">Escríbenos o llámanos y te guardamos el sitio.</p>
+<section class="dark"><div class="wrap">
+  <div class="k">Cómo será</div>
+  <h2>Cercano, participativo y <em class="p">muy práctico</em></h2>
+  <p class="lead">Una formación en la que podrás aprender, compartir experiencias y resolver tus dudas directamente con nuestros entrenadores.</p>
+  <div class="how">
+    <div><b>Práctico</b><span>Aprendes haciendo los ejercicios, no solo escuchando.</span></div>
+    <div><b>Grupo reducido</b><span>Máximo 10 personas, para que haya tiempo para todos.</span></div>
+    <div><b>Tus dudas</b><span>Traes tu caso y lo resolvemos contigo.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="about">
+    <img src="img/estudio.jpg" alt="El estudio de Adinfit en Egia, con las máquinas junto a los ventanales">
+    <div>
+      <div class="k">Quiénes somos</div>
+      <h2>Adinfit Studio</h2>
+      <p class="muted">Somos un estudio de entrenamiento especializado en fuerza y movilidad para personas de más de 50 años, en Egia (Donostia). Entrenamos cada día con personas mayores, y en este taller te contamos lo que hemos aprendido para que puedas aplicarlo en casa.</p>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="k">Información práctica</div>
+  <h2>Toda la información</h2>
   <div class="info">
-    <div><small>Cuándo</small><b>Sábado 12 dic</b></div>
+    <div><small>Cuándo</small><b>Sábado 12 de diciembre</b></div>
     <div><small>Duración</small><b>2 horas</b></div>
-    <div><small>Dónde</small><b>Adinfit Studio</b><span><a href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener">Duque de Mandas 4, Egia · Donostia</a></span></div>
+    <div><small>Dónde</small><b>Adinfit Studio</b><span><a href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener">Duque de Mandas 4, 20012 Egia · Donostia</a></span></div>
     <div><small>Precio</small><b>30 €</b><span>Sin coste para clientes de Adinfit</span></div>
   </div>
   <div class="limit">PLAZAS LIMITADAS · MÁXIMO 10 PERSONAS</div>
-  <div class="btns">
-    <a class="btn btn-o" href="https://wa.me/34688659212?text=Hola%2C%20quiero%20reservar%20plaza%20para%20el%20taller%20del%2012%20de%20diciembre.">Reservar por WhatsApp</a>
-    <a class="btn btn-g" href="tel:+34688659212">Llamar · 688 659 212</a>
-    <a class="btn btn-g" href="mailto:info@adinfitstudio.com?subject=Reserva%20taller%2012%20de%20diciembre">info@adinfitstudio.com</a>
-  </div>
+  <div class="map"><iframe loading="lazy" title="Mapa: Adinfit Studio, Duque de Mandas 4, Donostia" src="https://maps.google.com/maps?q=Duque%20de%20Mandas%204%2C%2020012%20Donostia&z=16&output=embed"></iframe></div>
 </div></section>
+
+<section class="dark" id="reserva"><div class="wrap">
+  <div class="k">Reserva</div>
+  <h2>Reserva tu <em class="p">plaza</em></h2>
+  <p class="lead">Déjanos tus datos y te escribimos para confirmar tu plaza.</p>
+
+  <form id="f" novalidate>
+    <input type="hidden" name="_subject" value="Nueva reserva · Taller familiares 12 dic">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <div class="f2">
+      <div><label for="nombre">Nombre y apellidos</label><input id="nombre" name="Nombre" required autocomplete="name"></div>
+      <div><label for="tel">Teléfono</label><input id="tel" name="Teléfono" type="tel" required autocomplete="tel" inputmode="tel"></div>
+    </div>
+    <div class="f2">
+      <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div><label for="plazas">¿Cuántas plazas?</label>
+        <select id="plazas" name="Plazas"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+    </div>
+    <div><label>¿Ya eres cliente de Adinfit?</label>
+      <div class="radios"><label><input type="radio" name="Cliente de Adinfit" value="Sí" required> Sí</label><label><input type="radio" name="Cliente de Adinfit" value="No"> No</label></div>
+    </div>
+    <div><label for="msg">Cuéntanos sobre tus padres <i>(opcional)</i></label>
+      <textarea id="msg" name="Mensaje" placeholder="Edad, qué les cuesta más, alguna duda que quieras traer al taller…"></textarea></div>
+    <label class="consent"><input type="checkbox" name="Acepta privacidad" value="Sí" required><span>Acepto que Adinfit Studio use mis datos solo para gestionar mi reserva y contactarme sobre este taller.</span></label>
+    <button class="btn btn-o send" type="submit">Enviar reserva</button>
+    <div class="msg" id="m" role="status" aria-live="polite"></div>
+  </form>
+
+  <p class="alt">¿Prefieres hablar? <a href="tel:+34688659212">688 659 212</a> · <a href="https://wa.me/34688659212?text=Hola%2C%20quiero%20reservar%20plaza%20para%20el%20taller%20del%2012%20de%20diciembre.">WhatsApp</a> · <a href="mailto:info@adinfitstudio.com">info@adinfitstudio.com</a></p>
+  <p class="legal">Responsable: Adinfit Studio SL. Finalidad: gestionar tu reserva del taller. Tus datos no se ceden a terceros salvo obligación legal ni se usan para otros fines. Puedes ejercer tus derechos de acceso, rectificación y supresión escribiendo a info@adinfitstudio.com.</p>
+</div></section>
+
 </main>
 
 <footer class="foot"><div class="wrap">
@@ -118,9 +250,33 @@ p+p{margin-top:12px}
   <a href="https://www.instagram.com/adinfit_studio/" target="_blank" rel="noopener">@adinfit_studio</a> · <a href="https://adinfitstudio.com" target="_blank" rel="noopener">adinfitstudio.com</a>
 </div></footer>
 
-<nav class="bar">
-  <a class="btn btn-o" href="https://wa.me/34688659212?text=Hola%2C%20quiero%20reservar%20plaza%20para%20el%20taller%20del%2012%20de%20diciembre.">WhatsApp</a>
+<nav class="bar" id="bar">
+  <a class="btn btn-o" href="#reserva">Reservar plaza</a>
   <a class="btn btn-g" href="tel:+34688659212">Llamar</a>
 </nav>
+
+<script>
+(function(){
+  var f=document.getElementById('f'),m=document.getElementById('m'),b=f.querySelector('.send');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return}
+    b.disabled=true;b.textContent='Enviando…';m.className='msg';
+    fetch('https://formsubmit.co/ajax/info@adinfitstudio.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false')throw j;return j})})
+      .then(function(){
+        f.querySelectorAll('input:not([type=hidden]),select,textarea,.radios,.consent,.f2,label').forEach(function(el){el.style.display='none'});
+        b.style.display='none';
+        m.className='msg ok';m.innerHTML='<b>¡Reserva enviada!</b>Te escribimos en breve para confirmar tu plaza.';
+      })
+      .catch(function(){
+        b.disabled=false;b.textContent='Enviar reserva';
+        m.className='msg err';m.innerHTML='No se ha podido enviar. Escríbenos por <a href="https://wa.me/34688659212">WhatsApp</a> o llama al <a href="tel:+34688659212">688 659 212</a>.';
+      });
+  });
+  var bar=document.getElementById('bar'),res=document.getElementById('reserva');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){bar.classList.toggle('hide',es[0].isIntersecting)}).observe(res)}
+})();
+</script>
 </body>
 </html>
