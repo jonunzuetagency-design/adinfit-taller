@@ -213,10 +213,9 @@ textarea{min-height:110px;resize:vertical}
     <div><small>Cuándo</small><b>Sábado 12 de diciembre</b></div>
     <div><small>Duración</small><b>2 horas</b></div>
     <div><small>Dónde</small><b>Adinfit Studio</b><span><a href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener">Duque de Mandas 4, 20012 Egia · Donostia</a></span></div>
-    <div><small>Precio</small><b>30 € <span>IVA incluido</span></b><span>Sin coste para clientes de Adinfit</span></div>
+    <div><small>Precio</small><b>30 €</b><span>Sin coste para clientes de Adinfit</span></div>
   </div>
   <div class="limit">PLAZAS LIMITADAS · MÁXIMO 10 PERSONAS</div>
-  <p class="note">Reservar no supone ningún pago. Tu plaza queda confirmada cuando te respondamos. Consulta las <a href="condiciones.html">condiciones de la reserva</a> (pago y cancelación).</p>
   <p class="note">El taller es formativo y no sustituye la valoración de un médico o fisioterapeuta. Si tus padres tienen alguna patología, consulta antes con su profesional sanitario.</p>
   <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener"><span><small>Cómo llegar</small><b>Duque de Mandas 4, Egia</b>Abrir en Google Maps</span><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></a>
 </div></section>
@@ -224,7 +223,7 @@ textarea{min-height:110px;resize:vertical}
 <section class="dark" id="reserva"><div class="wrap">
   <div class="k">Reserva</div>
   <h2>Reserva tu <em class="p">plaza</em></h2>
-  <p class="lead">Déjanos tus datos y te escribimos para confirmar tu plaza.</p>
+  <p class="lead">Déjanos tus datos y te confirmamos si queda plaza. Como solo hay 10, se asignan por orden de llegada.</p>
   <p class="hint" style="margin-top:8px">Todos los campos son obligatorios salvo los marcados como opcionales.</p>
 
   <form id="f" novalidate>
@@ -250,8 +249,8 @@ textarea{min-height:110px;resize:vertical}
       <b>Información básica sobre protección de datos</b>
       <dl>
         <dt>Responsable</dt><dd>Adinfit Studio SL (B56171705).</dd>
-        <dt>Finalidad</dt><dd>Gestionar tu reserva del taller y contactarte sobre ella.</dd>
-        <dt>Legitimación</dt><dd>Tu solicitud de reserva (medidas precontractuales, art. 6.1.b RGPD).</dd>
+        <dt>Finalidad</dt><dd>Responder a tu reserva, confirmarte si hay plaza y contactarte sobre el taller.</dd>
+        <dt>Legitimación</dt><dd>Tu propia solicitud (art. 6.1.b RGPD).</dd>
         <dt>Destinatarios</dt><dd>No se ceden datos a terceros. Los recibimos a través de Formspark (Bélgica), que los guarda en la UE como encargado del tratamiento.</dd>
         <dt>Derechos</dt><dd>Acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a info@adinfitstudio.com. Puedes reclamar ante la AEPD.</dd>
         <dt>Más información</dt><dd><a href="privacidad.html" target="_blank">Política de privacidad</a>.</dd>
@@ -269,7 +268,7 @@ textarea{min-height:110px;resize:vertical}
 <footer class="foot"><div class="wrap">
   <b>Adinfit Studio</b> · Fuerza y movilidad +50 · Duque de Mandas 4, 20012 Egia, Donostia<br>
   <a href="https://www.instagram.com/adinfit_studio/" target="_blank" rel="noopener">@adinfit_studio</a> · <a href="https://adinfitstudio.com" target="_blank" rel="noopener">adinfitstudio.com</a><br>
-  <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="condiciones.html">Condiciones de la reserva</a>
+  <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · Esta web no usa cookies
 </div></footer>
 
 <nav class="bar" id="bar">
@@ -291,7 +290,7 @@ var ENDPOINT='https://submit-form.com/FORMSPARK_FORM_ID'; /* PENDIENTE: ID del f
       .then(function(){
         f.querySelectorAll('.f2,.consent,.layer,form > div:not(.msg)').forEach(function(el){el.style.display='none'});
         b.style.display='none';
-        m.className='msg ok';m.innerHTML='<b>¡Reserva enviada!</b>Te escribimos en breve para confirmar tu plaza.';
+        m.className='msg ok';m.innerHTML='<b>¡Reserva enviada!</b>Te confirmamos tu plaza en breve.';
       })
       .catch(function(){
         b.disabled=false;b.textContent='Enviar reserva';
