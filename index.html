@@ -145,7 +145,7 @@ details.layer a{color:#fff}
     <div><label for="msg">Comentario <i>(opcional)</i></label>
       <textarea id="msg" name="Comentarios" maxlength="600" placeholder="Por ejemplo, a qué hora prefieres que te llamemos."></textarea>
       <p class="hint">No incluyas datos de salud ni de otras personas.</p></div>
-    <label class="consent"><input type="checkbox" name="Ha leído la política de privacidad" value="Sí" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y soy mayor de 14 años. <b class="req">*</b></span></label>
+    <label class="consent"><input type="checkbox" id="acepto" name="Ha leído la política de privacidad" value="Sí" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y soy mayor de 14 años. <b class="req">*</b></span></label>
     <button class="btn send" type="submit">Enviar reserva</button>
     <div class="msg" id="m" role="status" aria-live="polite"></div>
     <details class="layer"><summary>Información básica sobre protección de datos</summary>
@@ -174,6 +174,8 @@ details.layer a{color:#fff}
   var f=document.getElementById('f'),m=document.getElementById('m'),b=f.querySelector('.send');
   f.addEventListener('submit',function(e){
     e.preventDefault();
+    var ac=document.getElementById('acepto');
+    if(!ac.checked){m.className='msg err';m.innerHTML='Para enviar la reserva tienes que marcar la casilla de la política de privacidad.';ac.focus();return}
     if(!f.checkValidity()){f.reportValidity();return}
     b.disabled=true;b.textContent='Enviando…';m.className='msg';
     fetch('https://formsubmit.co/ajax/info@adinfitstudio.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
