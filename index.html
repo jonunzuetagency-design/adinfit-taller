@@ -8,8 +8,7 @@
 <meta name="description" content="Taller práctico para ayudar a tus padres a mantenerse fuertes, activos y autónomos. Sábado 12 de diciembre en Adinfit Studio (Egia, Donostia). Máximo 10 personas.">
 <meta name="theme-color" content="#072834">
 <link rel="icon" href="img/logo-iso.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{--navy:#072834;--navy2:#0c3443;--orange:#FF881F;--grey:#EDEDED;--ink:#3c555f}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -79,9 +78,12 @@ p+p{margin-top:14px}
 .info b{display:block;font-size:18px;margin-top:2px;line-height:1.3}
 .info span{font-size:13.5px;color:var(--ink)}
 .info a{color:var(--navy)}
+.note{margin-top:14px;font-size:13.5px;color:var(--ink);line-height:1.55}.note a{color:var(--navy);font-weight:600}
 .limit{margin-top:14px;background:var(--orange);color:var(--navy);border-radius:16px;padding:16px 18px;font-weight:700;text-align:center;letter-spacing:.05em}
-.map{margin-top:14px;border-radius:18px;overflow:hidden;background:#d8dee0;aspect-ratio:16/9}
-.map iframe{width:100%;height:100%;border:0;display:block}
+.maplink{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--navy);text-decoration:none;border-radius:18px;padding:20px 22px;font-size:14px;color:var(--grey)}
+.maplink small{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+.maplink b{display:block;font-size:18px;color:#fff}
+.maplink svg{width:40px;height:40px;flex:none;stroke:var(--orange);fill:none;stroke-width:2}
 
 .about{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
 .about img{border-radius:20px;aspect-ratio:4/5;object-fit:cover}
@@ -102,7 +104,14 @@ textarea{min-height:110px;resize:vertical}
 .radios label:has(input:checked){border-color:var(--orange);background:rgba(255,136,31,.12)}
 .consent{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;font-weight:300;color:var(--grey);line-height:1.5}
 .consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--orange)}
-.hp{position:absolute;left:-9999px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hint{margin-top:6px;font-size:12.5px;color:rgba(237,237,237,.7)}
+.consent a{color:var(--orange);font-weight:600}
+.layer{background:rgba(237,237,237,.06);border:1px solid rgba(237,237,237,.18);border-radius:14px;padding:16px 18px;font-size:12.5px;line-height:1.5;color:rgba(237,237,237,.85)}
+.layer b{display:block;font-size:13px;color:#fff;margin-bottom:8px}
+.layer dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px}
+.layer dt{font-weight:700;color:var(--orange)}
+.layer a{color:#fff}
 .send{width:100%;font-size:17px;padding:17px}
 .send[disabled]{opacity:.6;cursor:wait}
 .msg{display:none;border-radius:16px;padding:22px;text-align:center}
@@ -204,22 +213,23 @@ textarea{min-height:110px;resize:vertical}
     <div><small>Cuándo</small><b>Sábado 12 de diciembre</b></div>
     <div><small>Duración</small><b>2 horas</b></div>
     <div><small>Dónde</small><b>Adinfit Studio</b><span><a href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener">Duque de Mandas 4, 20012 Egia · Donostia</a></span></div>
-    <div><small>Precio</small><b>30 €</b><span>Sin coste para clientes de Adinfit</span></div>
+    <div><small>Precio</small><b>30 € <span>IVA incluido</span></b><span>Sin coste para clientes de Adinfit</span></div>
   </div>
   <div class="limit">PLAZAS LIMITADAS · MÁXIMO 10 PERSONAS</div>
-  <div class="map"><iframe loading="lazy" title="Mapa: Adinfit Studio, Duque de Mandas 4, Donostia" src="https://maps.google.com/maps?q=Duque%20de%20Mandas%204%2C%2020012%20Donostia&z=16&output=embed"></iframe></div>
+  <p class="note">Reservar no supone ningún pago. Tu plaza queda confirmada cuando te respondamos. Consulta las <a href="condiciones.html">condiciones de la reserva</a> (pago y cancelación).</p>
+  <p class="note">El taller es formativo y no sustituye la valoración de un médico o fisioterapeuta. Si tus padres tienen alguna patología, consulta antes con su profesional sanitario.</p>
+  <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Duque+de+Mandas+4+20012+Donostia" target="_blank" rel="noopener"><span><small>Cómo llegar</small><b>Duque de Mandas 4, Egia</b>Abrir en Google Maps</span><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></a>
 </div></section>
 
 <section class="dark" id="reserva"><div class="wrap">
   <div class="k">Reserva</div>
   <h2>Reserva tu <em class="p">plaza</em></h2>
   <p class="lead">Déjanos tus datos y te escribimos para confirmar tu plaza.</p>
+  <p class="hint" style="margin-top:8px">Todos los campos son obligatorios salvo los marcados como opcionales.</p>
 
   <form id="f" novalidate>
-    <input type="hidden" name="_subject" value="Nueva reserva · Taller familiares 12 dic">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_email.subject" value="Nueva reserva · Taller familiares 12 dic">
+    <div class="hp" aria-hidden="true"><label>No rellenar<input type="text" name="_honeypot" tabindex="-1" autocomplete="off"></label></div>
     <div class="f2">
       <div><label for="nombre">Nombre y apellidos</label><input id="nombre" name="Nombre" required autocomplete="name"></div>
       <div><label for="tel">Teléfono</label><input id="tel" name="Teléfono" type="tel" required autocomplete="tel" inputmode="tel"></div>
@@ -232,22 +242,34 @@ textarea{min-height:110px;resize:vertical}
     <div><label>¿Ya eres cliente de Adinfit?</label>
       <div class="radios"><label><input type="radio" name="Cliente de Adinfit" value="Sí" required> Sí</label><label><input type="radio" name="Cliente de Adinfit" value="No"> No</label></div>
     </div>
-    <div><label for="msg">Cuéntanos sobre tus padres <i>(opcional)</i></label>
-      <textarea id="msg" name="Mensaje" placeholder="Edad, qué les cuesta más, alguna duda que quieras traer al taller…"></textarea></div>
-    <label class="consent"><input type="checkbox" name="Acepta privacidad" value="Sí" required><span>Acepto que Adinfit Studio use mis datos solo para gestionar mi reserva y contactarme sobre este taller.</span></label>
+    <div><label for="msg">¿Alguna duda o comentario? <i>(opcional)</i></label>
+      <textarea id="msg" name="Comentarios" maxlength="600" placeholder="Por ejemplo, si prefieres que te llamemos a una hora concreta."></textarea>
+      <p class="hint">Por favor, no incluyas datos de salud ni datos de otras personas. Si quieres comentar el caso de tus padres, lo hablamos en el taller.</p></div>
+    <label class="consent"><input type="checkbox" name="Ha leído la política de privacidad" value="Sí" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y soy mayor de 14 años.</span></label>
+    <div class="layer">
+      <b>Información básica sobre protección de datos</b>
+      <dl>
+        <dt>Responsable</dt><dd>Adinfit Studio SL (B56171705).</dd>
+        <dt>Finalidad</dt><dd>Gestionar tu reserva del taller y contactarte sobre ella.</dd>
+        <dt>Legitimación</dt><dd>Tu solicitud de reserva (medidas precontractuales, art. 6.1.b RGPD).</dd>
+        <dt>Destinatarios</dt><dd>No se ceden datos a terceros. Los recibimos a través de Formspark (Bélgica), que los guarda en la UE como encargado del tratamiento.</dd>
+        <dt>Derechos</dt><dd>Acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a info@adinfitstudio.com. Puedes reclamar ante la AEPD.</dd>
+        <dt>Más información</dt><dd><a href="privacidad.html" target="_blank">Política de privacidad</a>.</dd>
+      </dl>
+    </div>
     <button class="btn btn-o send" type="submit">Enviar reserva</button>
     <div class="msg" id="m" role="status" aria-live="polite"></div>
   </form>
 
   <p class="alt">¿Prefieres hablar? <a href="tel:+34688659212">688 659 212</a> · <a href="https://wa.me/34688659212?text=Hola%2C%20quiero%20reservar%20plaza%20para%20el%20taller%20del%2012%20de%20diciembre.">WhatsApp</a> · <a href="mailto:info@adinfitstudio.com">info@adinfitstudio.com</a></p>
-  <p class="legal">Responsable: Adinfit Studio SL. Finalidad: gestionar tu reserva del taller. Tus datos no se ceden a terceros salvo obligación legal ni se usan para otros fines. Puedes ejercer tus derechos de acceso, rectificación y supresión escribiendo a info@adinfitstudio.com.</p>
 </div></section>
 
 </main>
 
 <footer class="foot"><div class="wrap">
   <b>Adinfit Studio</b> · Fuerza y movilidad +50 · Duque de Mandas 4, 20012 Egia, Donostia<br>
-  <a href="https://www.instagram.com/adinfit_studio/" target="_blank" rel="noopener">@adinfit_studio</a> · <a href="https://adinfitstudio.com" target="_blank" rel="noopener">adinfitstudio.com</a>
+  <a href="https://www.instagram.com/adinfit_studio/" target="_blank" rel="noopener">@adinfit_studio</a> · <a href="https://adinfitstudio.com" target="_blank" rel="noopener">adinfitstudio.com</a><br>
+  <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="condiciones.html">Condiciones de la reserva</a>
 </div></footer>
 
 <nav class="bar" id="bar">
@@ -256,16 +278,18 @@ textarea{min-height:110px;resize:vertical}
 </nav>
 
 <script>
+var ENDPOINT='https://submit-form.com/FORMSPARK_FORM_ID'; /* PENDIENTE: ID del formulario en la cuenta Formspark de Adinfit */
 (function(){
   var f=document.getElementById('f'),m=document.getElementById('m'),b=f.querySelector('.send');
   f.addEventListener('submit',function(e){
     e.preventDefault();
     if(!f.checkValidity()){f.reportValidity();return}
     b.disabled=true;b.textContent='Enviando…';m.className='msg';
-    fetch('https://formsubmit.co/ajax/info@adinfitstudio.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false')throw j;return j})})
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v});
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){if(!r.ok)throw r;return r.json()})
       .then(function(){
-        f.querySelectorAll('input:not([type=hidden]),select,textarea,.radios,.consent,.f2,label').forEach(function(el){el.style.display='none'});
+        f.querySelectorAll('.f2,.consent,.layer,form > div:not(.msg)').forEach(function(el){el.style.display='none'});
         b.style.display='none';
         m.className='msg ok';m.innerHTML='<b>¡Reserva enviada!</b>Te escribimos en breve para confirmar tu plaza.';
       })
