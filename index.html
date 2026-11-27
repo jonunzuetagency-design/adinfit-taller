@@ -67,6 +67,7 @@ textarea{min-height:80px;resize:vertical}
 .radios label{flex:1;margin:0;display:flex;align-items:center;justify-content:center;gap:8px;border:2px solid rgba(237,237,237,.25);border-radius:12px;padding:11px;cursor:pointer;font-size:15px;color:#fff}
 .radios input{width:auto;accent-color:var(--orange)}
 .radios label:has(input:checked){border-color:var(--orange);background:rgba(255,136,31,.12)}
+.req{color:var(--orange);font-weight:700}
 .hint{margin-top:5px;font-size:12px;color:rgba(237,237,237,.65)}
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:300;color:var(--grey);margin:0}
 .consent input{width:22px;height:22px;flex:none;accent-color:var(--orange)}
@@ -126,7 +127,8 @@ details.layer a{color:#fff}
 <section class="dark" id="reserva"><div class="wrap">
   <div class="k">Reserva</div>
   <h2>Reserva tu <span class="p">plaza</span></h2>
-  <p class="lead">Solo hay 10 plazas y se asignan por orden de llegada. Te confirmamos si queda sitio. Todos los campos son obligatorios salvo los opcionales.</p>
+  <p class="lead">Solo hay 10 plazas y se asignan por orden de llegada. Te confirmamos si queda sitio.</p>
+  <p class="hint" style="margin-top:6px"><b class="req">*</b> Campo obligatorio</p>
 
   <form id="f" novalidate>
     <input type="hidden" name="_subject" value="Nueva reserva · Taller familiares 12 dic">
@@ -134,19 +136,16 @@ details.layer a{color:#fff}
     <input type="hidden" name="_captcha" value="false">
     <div class="hp" aria-hidden="true"><label>No rellenar<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
     <div class="f2">
-      <div><label for="nombre">Nombre y apellidos</label><input id="nombre" name="Nombre" required autocomplete="name"></div>
-      <div><label for="tel">Teléfono</label><input id="tel" name="Teléfono" type="tel" required autocomplete="tel" inputmode="tel"></div>
+      <div><label for="nombre">Nombre y apellidos <b class="req">*</b></label><input id="nombre" name="Nombre" required autocomplete="name"></div>
+      <div><label for="tel">Teléfono <b class="req">*</b></label><input id="tel" name="Teléfono" type="tel" required autocomplete="tel" inputmode="tel"></div>
     </div>
-    <div class="f2">
-      <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-      <div><label for="plazas">Plazas</label><select id="plazas" name="Plazas"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
-    </div>
-    <div><label>¿Ya eres cliente de Adinfit?</label>
+    <div><label for="email">Email <b class="req">*</b></label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div><label>¿Ya eres cliente de Adinfit? <b class="req">*</b></label>
       <div class="radios"><label><input type="radio" name="Cliente de Adinfit" value="Sí" required> Sí</label><label><input type="radio" name="Cliente de Adinfit" value="No"> No</label></div></div>
     <div><label for="msg">Comentario <i>(opcional)</i></label>
       <textarea id="msg" name="Comentarios" maxlength="600" placeholder="Por ejemplo, a qué hora prefieres que te llamemos."></textarea>
       <p class="hint">No incluyas datos de salud ni de otras personas.</p></div>
-    <label class="consent"><input type="checkbox" name="Ha leído la política de privacidad" value="Sí" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y soy mayor de 14 años.</span></label>
+    <label class="consent"><input type="checkbox" name="Ha leído la política de privacidad" value="Sí" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y soy mayor de 14 años. <b class="req">*</b></span></label>
     <button class="btn send" type="submit">Enviar reserva</button>
     <div class="msg" id="m" role="status" aria-live="polite"></div>
     <details class="layer"><summary>Información básica sobre protección de datos</summary>
